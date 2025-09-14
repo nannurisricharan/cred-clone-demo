@@ -1,1 +1,1 @@
-"Rewards module" 
+"Unfinished changes/ Rewards logic" 
